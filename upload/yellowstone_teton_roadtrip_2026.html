@@ -1,0 +1,1750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yellowstone & Grand Teton Family Road Trip 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Source+Serif+4:wght@300;400;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bark: #2C1810;
+    --pine: #1A3A2A;
+    --sage: #7A9E7E;
+    --amber: #E8A020;
+    --geyser: #4FB3C8;
+    --cream: #F7F2E8;
+    --stone: #C4B99A;
+    --rust: #B84B2A;
+    --midnight: #0D1F18;
+    --gold: #D4A843;
+    --warning: #D97706;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Source Serif 4', Georgia, serif;
+    background: var(--cream);
+    color: var(--bark);
+    line-height: 1.7;
+  }
+
+  /* ========== COVER ========== */
+  .cover {
+    background: var(--midnight);
+    color: var(--cream);
+    padding: 5rem 3rem 4rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .cover::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 60% 40% at 70% 30%, rgba(74,179,200,0.15) 0%, transparent 60%),
+      radial-gradient(ellipse 50% 60% at 20% 80%, rgba(26,58,42,0.8) 0%, transparent 60%),
+      url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%234fb3c8' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+
+  .cover-content { position: relative; max-width: 900px; }
+
+  .trip-badge {
+    display: inline-block;
+    background: var(--sage);
+    color: var(--midnight);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    padding: 0.3rem 1rem;
+    border-radius: 2px;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+  }
+
+  .cover h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.4rem, 5vw, 4rem);
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 0.8rem;
+    color: var(--cream);
+  }
+  .cover h1 span { color: var(--geyser); }
+
+  .cover-subtitle {
+    font-size: 1.1rem;
+    color: var(--stone);
+    margin-bottom: 2.5rem;
+    font-weight: 300;
+  }
+
+  .cover-meta {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 1rem;
+    max-width: 700px;
+  }
+
+  .meta-card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 6px;
+    padding: 0.9rem 1.1rem;
+  }
+  .meta-card .label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.62rem;
+    letter-spacing: 0.12em;
+    color: var(--sage);
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 0.3rem;
+  }
+  .meta-card .value {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--cream);
+  }
+
+  /* ========== ALERT BANNER ========== */
+  .alert-banner {
+    background: #7C2D12;
+    color: #FEF3C7;
+    padding: 1rem 2.5rem;
+    font-size: 0.88rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.8rem;
+    border-left: 4px solid var(--amber);
+  }
+  .alert-banner .icon { font-size: 1.1rem; flex-shrink: 0; margin-top: 0.1rem; }
+  .alert-banner strong { color: #FCD34D; }
+
+  /* ========== CONTAINER & LAYOUT ========== */
+  .container { max-width: 960px; margin: 0 auto; padding: 2rem 2rem; }
+
+  /* ========== SECTION HEADERS ========== */
+  .section-head {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin: 3rem 0 1.5rem;
+    padding-bottom: 0.8rem;
+    border-bottom: 2px solid var(--stone);
+  }
+  .section-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.75rem;
+    background: var(--pine);
+    color: var(--sage);
+    padding: 0.2rem 0.6rem;
+    border-radius: 3px;
+  }
+  .section-head h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.7rem;
+    color: var(--pine);
+    font-weight: 700;
+  }
+
+  /* ========== EV SUMMARY BOX ========== */
+  .ev-box {
+    background: linear-gradient(135deg, var(--pine) 0%, #1E4D35 100%);
+    color: var(--cream);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    margin-bottom: 2rem;
+  }
+  .ev-box h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: var(--geyser);
+  }
+  .ev-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+  }
+  .ev-stat { border-left: 3px solid var(--sage); padding-left: 0.8rem; }
+  .ev-stat .num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--amber);
+  }
+  .ev-stat .desc { font-size: 0.8rem; color: var(--stone); margin-top: 0.1rem; }
+
+  /* ========== ROUTE STRIP ========== */
+  .route-strip {
+    background: var(--bark);
+    color: var(--cream);
+    border-radius: 8px;
+    padding: 1.2rem 1.5rem;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.8rem;
+    overflow-x: auto;
+    white-space: nowrap;
+    margin-bottom: 2rem;
+  }
+  .route-strip span { color: var(--sage); }
+  .route-strip .arrow { color: var(--amber); margin: 0 0.4rem; }
+  .route-strip .km { color: var(--geyser); font-size: 0.7rem; }
+
+  /* ========== DAY CARDS ========== */
+  .day-card {
+    border: 1px solid #DDD4C0;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 12px rgba(44,24,16,0.07);
+  }
+
+  .day-header {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    padding: 1rem 1.5rem;
+    color: var(--cream);
+  }
+  .day-header.drive { background: var(--bark); }
+  .day-header.park { background: var(--pine); }
+  .day-header.teton { background: #1A2F4A; }
+  .day-header.return { background: #3D2B1F; }
+
+  .day-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    font-weight: 900;
+    color: var(--amber);
+    line-height: 1;
+    min-width: 1.8rem;
+  }
+  .day-info h3 { font-family: 'Playfair Display', serif; font-size: 1.1rem; }
+  .day-info .day-date {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.7rem;
+    color: var(--stone);
+    letter-spacing: 0.08em;
+  }
+  .day-badge {
+    margin-left: auto;
+    background: rgba(255,255,255,0.12);
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-family: 'JetBrains Mono', monospace;
+    white-space: nowrap;
+  }
+
+  .day-body { padding: 1.2rem 1.5rem; }
+
+  /* ========== HOURLY TIMELINE ========== */
+  .timeline { list-style: none; position: relative; padding-left: 1.8rem; }
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 0.6rem;
+    top: 0.5rem;
+    bottom: 0.5rem;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--sage), transparent);
+  }
+
+  .timeline li {
+    position: relative;
+    margin-bottom: 0.9rem;
+    font-size: 0.91rem;
+    padding-left: 0.8rem;
+  }
+  .timeline li::before {
+    content: '';
+    position: absolute;
+    left: -1.25rem;
+    top: 0.6rem;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--sage);
+    border: 2px solid var(--cream);
+    box-shadow: 0 0 0 1px var(--sage);
+  }
+  .timeline li.charge::before { background: var(--geyser); }
+  .timeline li.highlight::before { background: var(--amber); }
+  .timeline li.rest::before { background: var(--stone); }
+
+  .time-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.72rem;
+    background: var(--pine);
+    color: var(--sage);
+    padding: 0.1rem 0.5rem;
+    border-radius: 3px;
+    margin-right: 0.5rem;
+    display: inline-block;
+    vertical-align: middle;
+  }
+  .ev-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.65rem;
+    background: #0E4F60;
+    color: var(--geyser);
+    padding: 0.1rem 0.4rem;
+    border-radius: 3px;
+    margin-left: 0.4rem;
+  }
+  .overnight-tag {
+    display: inline-block;
+    background: #3D1F10;
+    color: #FDBA74;
+    font-size: 0.72rem;
+    font-family: 'JetBrains Mono', monospace;
+    padding: 0.25rem 0.7rem;
+    border-radius: 4px;
+    margin-top: 0.5rem;
+  }
+
+  /* ========== INFO COLS ========== */
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 1.5rem; }
+  @media (max-width: 640px) { .two-col { grid-template-columns: 1fr; } }
+  .three-col { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1.2rem; }
+  @media (max-width: 700px) { .three-col { grid-template-columns: 1fr; } }
+
+  /* ========== CARDS ========== */
+  .info-card {
+    background: white;
+    border: 1px solid #E5DDD0;
+    border-radius: 8px;
+    padding: 1.2rem;
+    margin-bottom: 1rem;
+  }
+  .info-card h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    color: var(--pine);
+    margin-bottom: 0.7rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid #E5DDD0;
+  }
+  .info-card ul { list-style: none; }
+  .info-card ul li {
+    font-size: 0.88rem;
+    padding: 0.3rem 0;
+    border-bottom: 1px dotted #EEE8DD;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  .info-card ul li:last-child { border-bottom: none; }
+  .info-card ul li .dot {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--sage);
+    flex-shrink: 0;
+    margin-top: 0.6rem;
+  }
+
+  /* ========== HIKE CARDS ========== */
+  .hike-card {
+    background: white;
+    border: 1px solid #E5DDD0;
+    border-left: 4px solid var(--pine);
+    border-radius: 0 8px 8px 0;
+    padding: 1rem 1.2rem;
+    margin-bottom: 0.8rem;
+  }
+  .hike-card.teton { border-left-color: #1A2F4A; }
+  .hike-name { font-weight: 600; font-size: 0.95rem; color: var(--pine); margin-bottom: 0.3rem; }
+  .hike-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 0.4rem;
+  }
+  .hike-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.66rem;
+    padding: 0.15rem 0.5rem;
+    border-radius: 20px;
+    background: var(--cream);
+    border: 1px solid var(--stone);
+    color: var(--bark);
+  }
+  .hike-tag.easy { background: #D1FAE5; border-color: #10B981; color: #065F46; }
+  .hike-tag.moderate { background: #FEF3C7; border-color: #F59E0B; color: #78350F; }
+  .hike-tag.hard { background: #FEE2E2; border-color: #EF4444; color: #7F1D1D; }
+  .hike-card p { font-size: 0.85rem; color: #5A4A3A; }
+
+  /* ========== CHARGE STATIONS ========== */
+  .charge-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin-bottom: 1.5rem; }
+  .charge-table th {
+    background: var(--pine);
+    color: var(--sage);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+    padding: 0.6rem 0.8rem;
+    text-align: left;
+    text-transform: uppercase;
+  }
+  .charge-table td { padding: 0.6rem 0.8rem; border-bottom: 1px solid #E5DDD0; vertical-align: top; }
+  .charge-table tr:last-child td { border-bottom: none; }
+  .charge-table tr:nth-child(even) td { background: #FAF7F2; }
+  .charge-speed {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.75rem;
+    color: var(--geyser);
+    font-weight: 700;
+  }
+  .charge-network {
+    font-size: 0.75rem;
+    color: #666;
+  }
+  .charge-note { font-size: 0.78rem; color: var(--rust); }
+
+  /* ========== RESTAURANTS ========== */
+  .resto-card {
+    background: white;
+    border: 1px solid #E5DDD0;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 0.7rem;
+    display: flex;
+    gap: 0.8rem;
+    align-items: flex-start;
+  }
+  .resto-icon {
+    font-size: 1.4rem;
+    flex-shrink: 0;
+  }
+  .resto-name { font-weight: 600; font-size: 0.9rem; }
+  .resto-loc { font-size: 0.75rem; color: #888; font-family: 'JetBrains Mono', monospace; }
+  .resto-desc { font-size: 0.83rem; color: #5A4A3A; margin-top: 0.2rem; }
+  .price-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.7rem;
+    color: var(--sage);
+    margin-left: 0.5rem;
+  }
+
+  /* ========== GEM CARDS ========== */
+  .gem-card {
+    background: linear-gradient(135deg, #1A3A2A 0%, #0D2E1E 100%);
+    color: var(--cream);
+    border-radius: 10px;
+    padding: 1.3rem;
+    margin-bottom: 1rem;
+  }
+  .gem-card h4 {
+    font-family: 'Playfair Display', serif;
+    color: var(--amber);
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+  }
+  .gem-card p { font-size: 0.85rem; color: var(--stone); }
+  .gem-card .gem-loc {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.68rem;
+    color: var(--sage);
+    margin-top: 0.5rem;
+    display: block;
+  }
+
+  /* ========== EXPENSE TABLE ========== */
+  .expense-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+  .expense-table th {
+    background: var(--bark);
+    color: var(--cream);
+    padding: 0.7rem 1rem;
+    text-align: left;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+  }
+  .expense-table td { padding: 0.65rem 1rem; border-bottom: 1px solid #E5DDD0; }
+  .expense-table tr:last-child td { border-bottom: none; font-weight: 700; background: #FFF8EE; }
+  .expense-table .amount {
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 600;
+    color: var(--pine);
+    text-align: right;
+  }
+  .expense-table .category { color: var(--bark); }
+  .expense-table .note { font-size: 0.78rem; color: #888; }
+
+  /* ========== PACKING LIST ========== */
+  .pack-section h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--pine);
+    font-size: 1rem;
+    margin: 1rem 0 0.6rem;
+    padding-left: 0.5rem;
+    border-left: 3px solid var(--sage);
+  }
+  .pack-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 0.4rem;
+    margin-bottom: 1rem;
+  }
+  .pack-item {
+    font-size: 0.83rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.35rem 0.5rem;
+    background: white;
+    border: 1px solid #EEE8DD;
+    border-radius: 5px;
+  }
+  .pack-item::before {
+    content: '□';
+    font-size: 0.9rem;
+    color: var(--sage);
+    flex-shrink: 0;
+  }
+  .pack-item.critical { border-color: var(--rust); }
+  .pack-item.critical::before { content: '⚠'; color: var(--rust); font-size: 0.75rem; }
+
+  /* ========== TIPS BOX ========== */
+  .tip-box {
+    background: #FFFBEB;
+    border: 1px solid #FCD34D;
+    border-left: 4px solid var(--amber);
+    border-radius: 0 8px 8px 0;
+    padding: 1rem 1.2rem;
+    margin: 1rem 0;
+    font-size: 0.88rem;
+  }
+  .tip-box strong { color: var(--bark); }
+
+  /* ========== FOOTER ========== */
+  .footer {
+    background: var(--bark);
+    color: var(--stone);
+    text-align: center;
+    padding: 2rem;
+    margin-top: 3rem;
+    font-size: 0.82rem;
+  }
+  .footer strong { color: var(--cream); }
+
+  /* Print */
+  @media print {
+    .cover { break-after: page; }
+    .day-card { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     COVER
+     ============================================================ -->
+<div class="cover">
+  <div class="cover-content">
+    <span class="trip-badge">🚗 EV Road Trip 2026 · Family of 4</span>
+    <h1>Yellowstone & <span>Grand Teton</span><br>National Parks</h1>
+    <p class="cover-subtitle">A complete 9-day family itinerary in the Hyundai Ioniq 9 Calligraphy Edition</p>
+    <div class="cover-meta">
+      <div class="meta-card">
+        <span class="label">Departure</span>
+        <span class="value">Fri Jul 31, 3 PM · Vancouver BC</span>
+      </div>
+      <div class="meta-card">
+        <span class="label">Return</span>
+        <span class="value">Sat Aug 8 · Vancouver BC</span>
+      </div>
+      <div class="meta-card">
+        <span class="label">Total Distance</span>
+        <span class="value">~2,900 km (1,800 mi)</span>
+      </div>
+      <div class="meta-card">
+        <span class="label">Camping</span>
+        <span class="value">3 Nights · Canyon Campground</span>
+      </div>
+      <div class="meta-card">
+        <span class="label">Vehicle</span>
+        <span class="value">2026 Ioniq 9 Calligraphy AWD</span>
+      </div>
+      <div class="meta-card">
+        <span class="label">EV Range</span>
+        <span class="value">311 mi EPA / ~270 mi real-world</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- IMPORTANT FEE ALERT -->
+<div class="alert-banner">
+  <span class="icon">⚠️</span>
+  <div>
+    <strong>2026 International Visitor Surcharge:</strong> As Canadian residents, your family is subject to a <strong>$100 USD per person (age 16+) surcharge</strong> at both Yellowstone AND Grand Teton National Parks on top of the standard $35/vehicle entrance fee. The most cost-effective option: purchase the <strong>Non-Resident "America the Beautiful" Annual Pass for $250 USD</strong>. Verify current policy at <em>nps.gov/planyourvisit/passes.htm</em> before departure. Budget for worst case: $35 + ($100 × number of adults 16+) per park.
+  </div>
+</div>
+
+<div class="container">
+
+<!-- ============================================================
+     SECTION 1: EV SPECS & CHARGING STRATEGY
+     ============================================================ -->
+<div class="section-head">
+  <span class="section-num">01</span>
+  <h2>Your Ioniq 9 Calligraphy — EV Overview</h2>
+</div>
+
+<div class="ev-box">
+  <h3>⚡ 2026 Hyundai Ioniq 9 AWD Performance Calligraphy</h3>
+  <div class="ev-grid">
+    <div class="ev-stat">
+      <div class="num">311 mi</div>
+      <div class="desc">EPA Range (~270 mi real-world with AC + 4 passengers + luggage)</div>
+    </div>
+    <div class="ev-stat">
+      <div class="num">24 min</div>
+      <div class="desc">10% → 80% at 350kW DC fast charger</div>
+    </div>
+    <div class="ev-stat">
+      <div class="num">40 min</div>
+      <div class="desc">10% → 80% at Tesla Supercharger (NACS port native)</div>
+    </div>
+    <div class="ev-stat">
+      <div class="num">110.3 kWh</div>
+      <div class="desc">Battery capacity · 800V architecture</div>
+    </div>
+    <div class="ev-stat">
+      <div class="num">422 HP</div>
+      <div class="desc">Dual motor AWD · Perfect for mountain terrain</div>
+    </div>
+    <div class="ev-stat">
+      <div class="num">Free</div>
+      <div class="desc">Level 2 chargers inside Yellowstone (Canyon, Mammoth, Old Faithful)</div>
+    </div>
+  </div>
+</div>
+
+<div class="tip-box">
+  <strong>🔑 Critical EV Strategy:</strong> Use the Gardiner Rivian Adventure Network (4 × 300kW ports, open to all EVs) as your primary fast charger before entering Yellowstone — this perfectly matches the Ioniq 9's 800V platform. Always pre-condition the battery by setting the charger as destination in your navigation 30 min before arrival. Charge to <strong>100%</strong> in Gardiner before entering the park. Inside the park, the free Level 2 chargers at Canyon Village are located in front of the Rhyolite and Washburn Lodges — plug in while you hike or eat. Keep a NACS-to-CCS1 adapter in your frunk for flexibility.
+</div>
+
+<!-- ROUTE STRIP -->
+<div class="route-strip">
+  🏔 <span>Vancouver BC</span><span class="arrow">→</span>
+  <span>Sumas Border</span><span class="arrow">→</span>
+  <span>Moses Lake WA</span> <span class="km">[290km]</span><span class="arrow">→</span>
+  <span>Spokane WA</span> <span class="km">[480km]</span><span class="arrow">→</span>
+  <span>Missoula MT</span> <span class="km">[800km]</span><span class="arrow">→</span>
+  <span>Bozeman MT</span> <span class="km">[1,140km]</span><span class="arrow">→</span>
+  <span>Gardiner MT</span> <span class="km">[1,265km]</span><span class="arrow">→</span>
+  <span>Yellowstone (North)</span> <span class="km">[1,340km]</span><span class="arrow">→</span>
+  <span>Grand Teton</span><span class="arrow">→</span>
+  <span>Vancouver BC</span>
+</div>
+
+<!-- ============================================================
+     SECTION 2: ITINERARY
+     ============================================================ -->
+<div class="section-head">
+  <span class="section-num">02</span>
+  <h2>Complete Hour-by-Hour Itinerary</h2>
+</div>
+
+<!-- ===== DAY 1 ===== -->
+<div class="day-card">
+  <div class="day-header drive">
+    <div class="day-num">1</div>
+    <div class="day-info">
+      <div class="day-date">FRIDAY · JULY 31, 2026</div>
+      <h3>Vancouver → Spokane, WA</h3>
+    </div>
+    <span class="day-badge">🚗 Transit · ~485 km</span>
+  </div>
+  <div class="day-body">
+    <ul class="timeline">
+      <li class="highlight">
+        <span class="time-tag">2:00 PM</span> Pre-condition battery at home charger. Pack car, gear check. Start navigation to Moses Lake WA, destination input triggers battery pre-conditioning.
+      </li>
+      <li>
+        <span class="time-tag">3:00 PM</span> Depart Vancouver. Head east on Trans-Canada Hwy 1, then south on BC-11 toward Sumas border crossing (avoid Peace Arch; Sumas is faster July-August).
+      </li>
+      <li>
+        <span class="time-tag">4:00 PM</span> Cross US border at Sumas/Lynden (I-5 border crossing alternative). Have passports ready + vehicle insurance. Estimated wait 20-45 min in summer. Continue east on SR-20.
+      </li>
+      <li>
+        <span class="time-tag">5:30 PM</span> <strong>Coulee City / Moses Lake area</strong> (approx. 3 hrs driving from Vancouver). Stop at Electrify America or Tesla Supercharger in Moses Lake, WA. Battery should be around 40-50%.
+        <span class="ev-tag">⚡ CHARGE STOP</span>
+      </li>
+      <li class="charge">
+        <span class="time-tag">5:30–6:30 PM</span> <strong>Rest + Charge + Dinner:</strong> Walmart Supercenter Moses Lake has Electrify America (150kW CCS). Charge 30-40 min. Grab dinner at a nearby restaurant or fast food (Applebee's, Burger King, Pizza Ranch all in Moses Lake). Top up to 80%.
+      </li>
+      <li>
+        <span class="time-tag">6:30 PM</span> Continue east on I-90 toward Spokane. ~200 km (2.5 hrs). Spectacular Columbia Plateau scenery.
+      </li>
+      <li>
+        <span class="time-tag">9:00 PM</span> <strong>Arrive Spokane, WA.</strong> Check into hotel. Pre-book: Hampton Inn or Marriott Spokane downtown.
+        <div class="overnight-tag">🌙 OVERNIGHT · Spokane, WA · Pre-book hotel with charging if possible</div>
+      </li>
+    </ul>
+    <div class="tip-box">
+      <strong>💡 Spokane EV Charging:</strong> TA Petro (10506 W Aero Rd) has Tesla Supercharger. Walmart Supercenter (15727 E Broadway) has Electrify America 350kW. Charge overnight to 100% if hotel has Level 2; otherwise charge to 80% here.
+    </div>
+  </div>
+</div>
+
+<!-- ===== DAY 2 ===== -->
+<div class="day-card">
+  <div class="day-header drive">
+    <div class="day-num">2</div>
+    <div class="day-info">
+      <div class="day-date">SATURDAY · AUGUST 1, 2026</div>
+      <h3>Spokane → Missoula → Bozeman, MT</h3>
+    </div>
+    <span class="day-badge">🚗 Transit · ~650 km</span>
+  </div>
+  <div class="day-body">
+    <ul class="timeline">
+      <li>
+        <span class="time-tag">7:00 AM</span> Breakfast in Spokane (Bruncheon or hotel breakfast). Depart 8 AM heading east on I-90 into Montana. Beautiful Bitterroot mountains.
+      </li>
+      <li>
+        <span class="time-tag">8:00 AM</span> Depart Spokane fully charged (100%). Cross into Idaho briefly, then into Montana. Speed limit 75 mph on I-90.
+      </li>
+      <li class="charge">
+        <span class="time-tag">11:00 AM</span> <strong>Missoula, MT</strong> (~3 hrs, ~320 km). Stop at Walmart Supercenter Missoula (3555 Mullan Rd) — Electrify America 50-150kW. Battery around 30-40%.
+        <span class="ev-tag">⚡ CHARGE STOP #1</span>
+      </li>
+      <li class="rest">
+        <span class="time-tag">11:00 AM–12:15 PM</span> <strong>Missoula rest stop (75 min):</strong> Walk along the Clark Fork River waterfront (5 min from Walmart). Lunch at Plonk Wine Bar & Provisions, or grab food from the Farmer's Market if Saturday morning. Charge to 80%.
+      </li>
+      <li>
+        <span class="time-tag">12:15 PM</span> Continue east on I-90 toward Bozeman. ~215 km (2.75 hrs). Stunning Blackfoot River Valley and Continental Divide. Watch for deer/elk crossing near Garrison.
+      </li>
+      <li class="highlight">
+        <span class="time-tag">3:00 PM</span> <strong>Arrive Bozeman, MT.</strong> Charge at Rivian Adventure Network (8 stations in Bozeman at Hilton Garden Inn, 2023 Commerce Way — 300kW, 800V compatible with Ioniq 9 — THIS IS YOUR BEST CHARGER OUTSIDE GARDINER).
+        <span class="ev-tag">⚡ CHARGE TO 100%</span>
+      </li>
+      <li class="rest">
+        <span class="time-tag">3:00–5:00 PM</span> Explore downtown Bozeman (walkable from Hilton area). Visit Main Street. Ice cream at Genuine Ice Cream. REI or Murdoch's for any last gear. Target for any forgotten camping supplies.
+      </li>
+      <li>
+        <span class="time-tag">5:00 PM</span> Check in to hotel. Dinner in Bozeman — <strong>Plonk</strong> (upscale), <strong>Ted's Montana Grill</strong> (bison burgers!), or <strong>Sir Scott's Oasis</strong> (local steakhouse classic).
+        <div class="overnight-tag">🌙 OVERNIGHT · Bozeman, MT · Hilton Garden Inn (charging on-site) or similar. Go to bed early — tomorrow is your first park day!</div>
+      </li>
+    </ul>
+  </div>
+</div>
+
+<!-- ===== DAY 3 ===== -->
+<div class="day-card">
+  <div class="day-header park">
+    <div class="day-num">3</div>
+    <div class="day-info">
+      <div class="day-date">SUNDAY · AUGUST 2, 2026</div>
+      <h3>Bozeman → Gardiner → North Entrance → Mammoth → Canyon Campground</h3>
+    </div>
+    <span class="day-badge">🦌 Park Arrival · Wildlife Day</span>
+  </div>
+  <div class="day-body">
+    <ul class="timeline">
+      <li class="highlight">
+        <span class="time-tag">5:30 AM</span> 🌅 <strong>Early rise!</strong> Pack and load car. Set Gardiner Rivian Adventure Network as navigation destination — this begins battery pre-conditioning automatically. Grab coffee/snacks packed night before.
+      </li>
+      <li>
+        <span class="time-tag">6:00 AM</span> Depart Bozeman. Head south on US-89 via Livingston, MT. The Paradise Valley drive along the Yellowstone River is absolutely stunning.
+      </li>
+      <li>
+        <span class="time-tag">7:20 AM</span> <strong>Livingston, MT</strong> (quick photo stop). See the Yellowstone River below. Do not stop long — push to Gardiner.
+      </li>
+      <li class="charge">
+        <span class="time-tag">7:45 AM</span> <strong>Gardiner, MT</strong> — Rivian Adventure Network. 4 × 300kW stations, open to all EVs, CCS connector. At 350kW the Ioniq 9 goes 10→80% in ~24 minutes. Even from 40%, you'll be fully charged and ready to go in under 35 min.
+        <span class="ev-tag">⚡ CHARGE TO 100%</span>
+      </li>
+      <li class="rest">
+        <span class="time-tag">7:45–8:30 AM</span> Breakfast in Gardiner while charging: <strong>Tumbleweed Bookstore & Café</strong> (great coffee + pastries) or <strong>Yellowstone Grill</strong> (hearty breakfast). This is your last good food stop before the park!
+      </li>
+      <li class="highlight">
+        <span class="time-tag">8:30 AM</span> 🎉 <strong>Enter Yellowstone — North Entrance (Gardiner). Show your America the Beautiful Pass.</strong> Roosevelt Arch photo stop mandatory — iconic gateway. You are now in America's first national park!
+      </li>
+      <li>
+        <span class="time-tag">8:45 AM</span> <strong>Mammoth Hot Springs</strong> (5 km inside gate). Best time to see it — morning light is magical. Walk the Upper Terraces boardwalk (30 min), then Lower Terraces (30 min). Look for elk grazing on the hotel lawn — common in summer mornings.
+      </li>
+      <li>
+        <span class="time-tag">10:00 AM</span> Drive east on Grand Loop Road toward Tower-Roosevelt (18 miles, ~35 min). Watch for bison on the road — slow down, never honk, wait patiently.
+      </li>
+      <li>
+        <span class="time-tag">10:45 AM</span> <strong>Tower Fall</strong> — Short walk (0.5 mi) to overlook of the 132-foot waterfall. Beautiful canyon walls. Quick stop at Tower General Store for Montana-made ice cream and drinks.
+      </li>
+      <li class="highlight">
+        <span class="time-tag">11:15 AM</span> 🐺🦌 <strong>LAMAR VALLEY</strong> — Drive northeast on the Northeast Entrance Road into America's Serengeti. Pull over frequently. Bring binoculars (essential!). In early August, look for: bison herds (guaranteed), pronghorn antelope, coyotes, grizzly bears (dawn/dusk), wolves (rare but Lamar is your best chance in the world). Drive slowly, 20-25 mph in the valley.
+      </li>
+      <li class="rest">
+        <span class="time-tag">12:30 PM</span> <strong>Picnic lunch</strong> at Slough Creek area or Pebble Creek — unpack your cooler. Stunning meadow views.
+      </li>
+      <li>
+        <span class="time-tag">1:30 PM</span> Drive back west through Tower Junction, south to Canyon Village. (~45 min, 30 miles). Watch for more wildlife in Hayden Valley glimpse on this drive.
+      </li>
+      <li class="highlight">
+        <span class="time-tag">2:15 PM</span> <strong>Check in at Canyon Campground</strong> (book months ahead at recreation.gov — campsites are $35/night). Set up camp. The campground has restrooms, water, and food storage bear boxes. ALWAYS use food storage boxes — rangers enforce this strictly.
+      </li>
+      <li>
+        <span class="time-tag">3:00 PM</span> <strong>Plug in at Canyon Village Level 2 charger</strong> (free, in front of Rhyolite/Washburn Lodges) while camp is set up. Let it charge while you explore the canyon.
+        <span class="ev-tag">⚡ FREE LEVEL 2 CHARGE</span>
+      </li>
+      <li>
+        <span class="time-tag">3:30 PM</span> <strong>Grand Canyon of the Yellowstone — NORTH RIM.</strong> Walk the North Rim Trail (3-5 miles). Must-see stops: <strong>Brink of the Lower Falls</strong> (steep 0.5 mile descent to the very edge of the 308-foot falls — WOW factor: 10/10). Then <strong>Lookout Point</strong> and <strong>Grandview Point</strong>.
+      </li>
+      <li>
+        <span class="time-tag">5:30 PM</span> <strong>Artist Point (South Rim)</strong> — The most photographed view in Yellowstone. The canyon turns golden in the evening light. Do not miss this.
+      </li>
+      <li>
+        <span class="time-tag">7:00 PM</span> Dinner at <strong>Canyon Lodge Eatery</strong> (cafeteria style, good stir-fry and wok station, multiple stations) or Canyon Fountain & Grill (burgers, fresher food per reviews). The M66 Bar & Grill is the most modern sit-down option.
+      </li>
+      <li>
+        <span class="time-tag">9:00 PM</span> Campfire back at Canyon Campground. Bear-proof all food. Enjoy the stars — minimal light pollution.
+        <div class="overnight-tag">🌙 NIGHT 1 · Canyon Campground ($35/night · Book on recreation.gov)</div>
+      </li>
+    </ul>
+  </div>
+</div>
+
+<!-- ===== DAY 4 ===== -->
+<div class="day-card">
+  <div class="day-header park">
+    <div class="day-num">4</div>
+    <div class="day-info">
+      <div class="day-date">MONDAY · AUGUST 3, 2026</div>
+      <h3>Norris → Old Faithful → Grand Prismatic → West Thumb Loop</h3>
+    </div>
+    <span class="day-badge">🌋 Geothermal Wonder Day</span>
+  </div>
+  <div class="day-body">
+    <ul class="timeline">
+      <li class="highlight">
+        <span class="time-tag">5:00 AM</span> 🌅 <strong>Hayden Valley wildlife drive BEFORE breakfast.</strong> Drive south from Canyon 10 minutes to Hayden Valley. Dawn is prime bison + grizzly bear time. Pull into every turnout. Grizzlies often feed on vegetation near the Yellowstone River at this hour.
+      </li>
+      <li class="rest">
+        <span class="time-tag">6:30 AM</span> Return to campground. Camp breakfast (stove oatmeal, coffee, fruit). Pack snacks and water for full day. Plug in car to Level 2 while eating.
+        <span class="ev-tag">⚡ TOP UP WHILE EATING</span>
+      </li>
+      <li>
+        <span class="time-tag">8:00 AM</span> Drive north to <strong>Norris Geyser Basin</strong> (12 miles, 20 min). This is Yellowstone's HOTTEST and most volatile thermal area. Walk the Back Basin loop (1.5 miles) to see Steamboat Geyser (world's tallest when active) and Echinus Geyser. Then Porcelain Basin loop (0.75 miles, exposed and vivid color).
+      </li>
+      <li>
+        <span class="time-tag">10:30 AM</span> Drive south to <strong>Madison Junction</strong> (14 miles, 25 min). Take a quick stop — watch for bison along the Madison River. Short drive on <strong>Firehole Canyon Drive</strong> — a secret 2-mile scenic road alongside the Firehole River with a gorgeous swimming hole (Firehole Swimming Area — one of only 2 legal swim spots in the park!). Perfect kid stop in hot August.
+      </li>
+      <li>
+        <span class="time-tag">11:30 AM</span> Continue south to <strong>Old Faithful area</strong> (16 miles, 30 min). Park in the large lot.
+      </li>
+      <li class="highlight">
+        <span class="time-tag">12:00 PM</span> 🌊 <strong>Old Faithful eruption viewing.</strong> Check the predicted eruption time at the Visitor Center (erupts every ~90 minutes). Get a seat on the benches early — it gets VERY crowded at noon. The eruption lasts 1.5-5 minutes, shoots 100-180 feet.
+      </li>
+      <li>
+        <span class="time-tag">12:30 PM</span> <strong>Lunch at Old Faithful Inn Dining Room</strong> (reservation required — book months ahead!) or Old Faithful Lodge Cafeteria (window seats overlook Old Faithful). Try the bison meatloaf or huckleberry shake.
+      </li>
+      <li>
+        <span class="time-tag">1:30 PM</span> <strong>Upper Geyser Basin walk</strong> (2-3 mile boardwalk loop). See Beehive Geyser (more spectacular than Old Faithful when active), Castle Geyser, Daisy Geyser, Morning Glory Pool. This area has extraordinary colors.
+      </li>
+      <li>
+        <span class="time-tag">3:00 PM</span> Drive north 3 miles to <strong>Midway Geyser Basin</strong>. Take the short boardwalk (0.5 mile loop) past Grand Prismatic Spring — you can see the vivid rainbow colors from the boardwalk edge. Then walk the <strong>Grand Prismatic Spring Overlook Trail</strong> (0.8 miles roundtrip) for the aerial view everyone uses as the Yellowstone postcard shot. THIS IS THE BEST VIEW IN THE PARK.
+      </li>
+      <li>
+        <span class="time-tag">4:30 PM</span> Drive south to <strong>West Thumb Geyser Basin</strong> (17 miles, 30 min). The 0.6-mile boardwalk sits directly on the shore of Yellowstone Lake — surreal hot springs bubbling beside the lake. See Fishing Cone (where people fished and cooked in the same spot historically).
+      </li>
+      <li>
+        <span class="time-tag">5:30 PM</span> Drive back north to Canyon (40 miles, 50 min). Stop at Hayden Valley overlook for sunset bison viewing.
+      </li>
+      <li>
+        <span class="time-tag">7:00 PM</span> Dinner: <strong>Canyon Lodge Eatery</strong> or cook at campsite (pasta, camp stove meal). Share the day's best wildlife photos around the campfire.
+        <div class="overnight-tag">🌙 NIGHT 2 · Canyon Campground</div>
+      </li>
+    </ul>
+  </div>
+</div>
+
+<!-- ===== DAY 5 ===== -->
+<div class="day-card">
+  <div class="day-header park">
+    <div class="day-num">5</div>
+    <div class="day-info">
+      <div class="day-date">TUESDAY · AUGUST 4, 2026</div>
+      <h3>Lamar Valley Dawn + Mount Washburn Hike + Storm Point</h3>
+    </div>
+    <span class="day-badge">🐻 Wildlife + Summit Day</span>
+  </div>
+  <div class="day-body">
+    <ul class="timeline">
+      <li class="highlight">
+        <span class="time-tag">4:30 AM</span> 🐺 <strong>Lamar Valley WOLF WATCH at dawn.</strong> This is arguably the best wildlife viewing on the planet. Drive northeast to Lamar Valley. Look for wolf-watchers with spotting scopes — they know where the packs are. Bring binoculars, dress warmly (50°F at dawn even in August). Stop at every pullout. Slough Creek area is particularly good.
+      </li>
+      <li>
+        <span class="time-tag">7:30 AM</span> Drive back to campground. Hearty camp breakfast — eggs, toast, coffee. This is a big hiking day.
+      </li>
+      <li>
+        <span class="time-tag">9:00 AM</span> Drive to <strong>Dunraven Pass Trailhead</strong> (4.5 miles north of Canyon Junction on Grand Loop Road). This is the trailhead for your biggest hike of the trip.
+      </li>
+      <li class="highlight">
+        <span class="time-tag">9:15 AM – 1:00 PM</span> 🏔 <strong>MOUNT WASHBURN HIKE</strong> (6.4 miles roundtrip, 1,400 ft elevation gain). This is Yellowstone's classic summit hike. The 10,219-foot peak has panoramic views of the Tetons, Absaroka Mountains, the Grand Canyon of the Yellowstone, and you can see smoke from the Yellowstone caldera. Bighorn sheep are common near the summit lookout tower. BRING BEAR SPRAY. Start early — thunderstorms build by 2 PM in August. Indian paintbrush and lupine wildflowers peak in late July/early August — spectacular color.
+      </li>
+      <li class="rest">
+        <span class="time-tag">1:00 PM</span> Return to campground. Lunch at Canyon General Store (grab sandwiches/trail snacks) or Canyon Soda Fountain (burgers, Montana-made Wilcoxson's ice cream).
+        <span class="ev-tag">⚡ PLUG IN LEVEL 2 WHILE HAVING LUNCH</span>
+      </li>
+      <li>
+        <span class="time-tag">2:30 PM</span> <strong>Storm Point Loop</strong> (2.5 miles, easy, 1 hour) — Drive to Yellowstone Lake east shore near Indian Pond. This trail winds through forest and meadow to a rocky bluff above Yellowstone Lake. Wildlife common along the shoreline. Gorgeous afternoon lake views. Good chance of seeing waterfowl, marmots.
+      </li>
+      <li>
+        <span class="time-tag">4:00 PM</span> <strong>Hayden Valley golden hour.</strong> Drive south from Canyon and do a slow wildlife drive through Hayden Valley in the afternoon light (bison and bears often active again before sunset).
+      </li>
+      <li>
+        <span class="time-tag">6:00 PM</span> Return to Canyon. Last night campfire dinner — grill brats or burgers. Pack all camping gear tonight for early morning departure.
+      </li>
+      <li>
+        <span class="time-tag">8:30 PM</span> Star-gazing at Canyon Campground. Yellowstone has exceptional dark skies. Milky Way visible in August with no moon.
+        <div class="overnight-tag">🌙 NIGHT 3 (FINAL) · Canyon Campground · PACK EVERYTHING TONIGHT for early departure</div>
+      </li>
+    </ul>
+  </div>
+</div>
+
+<!-- ===== DAY 6 ===== -->
+<div class="day-card">
+  <div class="day-header teton">
+    <div class="day-num">6</div>
+    <div class="day-info">
+      <div class="day-date">WEDNESDAY · AUGUST 5, 2026</div>
+      <h3>Yellowstone → South Entrance → Grand Teton National Park</h3>
+    </div>
+    <span class="day-badge">⛰ Grand Teton Day 1</span>
+  </div>
+  <div class="day-body">
+    <ul class="timeline">
+      <li>
+        <span class="time-tag">6:00 AM</span> Check out of Canyon Campground. Brief stop at Artist Point one final time if sunrise is beautiful (5-min detour).
+      </li>
+      <li>
+        <span class="time-tag">6:30 AM</span> Drive south from Canyon through Lake Village, Fishing Bridge, and Grant Village to Yellowstone South Entrance. Total ~60 miles, ~1.5 hours. Stop at Hayden Valley en route for one final wildlife scan.
+      </li>
+      <li>
+        <span class="time-tag">8:00 AM</span> Exit Yellowstone South Entrance → Enter John D. Rockefeller Jr. Memorial Parkway → Enter <strong>Grand Teton National Park</strong>. Show your America the Beautiful Pass.
+      </li>
+      <li>
+        <span class="time-tag">8:30 AM</span> <strong>Jackson Lake Dam Overlook</strong> — First iconic Teton view. The snow-capped Cathedral Group (Grand Teton, Owen, Teewinot) reflected in the reservoir. 📸 Excellent morning photography.
+      </li>
+      <li>
+        <span class="time-tag">9:00 AM</span> <strong>Colter Bay Village</strong> — Breakfast at Colter Bay Restaurant (hearty eggs and pancakes) or grab snacks at the village store. Short Lakeshore Trail walk (2.2-mile easy loop) along Jackson Lake if the family has energy. Beautiful casual hike with tremendous mountain reflections.
+      </li>
+      <li>
+        <span class="time-tag">10:30 AM</span> Drive south on Teton Park Road to <strong>Jenny Lake Visitor Center</strong>. ARRIVE BEFORE 10 AM ideally — parking fills by 9-10 AM in peak August. Overflow parking along the road.
+      </li>
+      <li class="highlight">
+        <span class="time-tag">11:00 AM</span> 🚤 <strong>Jenny Lake Boat Shuttle</strong> (~$20/person roundtrip) across to the west shore. Runs every 10-15 min. Takes 12 min. On the boat, you get your first close view of the Teton Range reflected in the crystal-clear glacial water.
+      </li>
+      <li>
+        <span class="time-tag">11:20 AM</span> 💧 <strong>Hidden Falls Trail</strong> (0.5 miles from boat dock, easy flat walk). The 100-foot cascading waterfall is one of the most beautiful in any national park. Perfect photo spot. Linger for 20-30 min.
+      </li>
+      <li>
+        <span class="time-tag">12:00 PM</span> 🏔 <strong>Inspiration Point</strong> (0.4 miles further up steep switchbacks from Hidden Falls). Panoramic view of Jenny Lake, Jackson Hole valley, and the full Teton Range. Worth every step. Kids from 5+ manage fine. Take breaks on the switchbacks.
+      </li>
+      <li class="rest">
+        <span class="time-tag">1:00 PM</span> Return via boat shuttle. Lunch at Dornan's Chuckwagon in Moose Village (20-min drive south): <strong>outdoor seating with the absolute best Teton view of any restaurant</strong>. Bison burgers, BBQ, local beers. Family-friendly, casual.
+      </li>
+      <li>
+        <span class="time-tag">2:30 PM</span> <strong>Snake River Overlook</strong> — 2.5 miles north of Moose. The same view Ansel Adams photographed in 1942. Pull over and take your time composing a family photo.
+      </li>
+      <li>
+        <span class="time-tag">3:00 PM</span> <strong>Mormon Row / Moulton Barns</strong> — Turn east on Antelope Flats Road from the main park road (Moose-to-Jackson area). The iconic weathered barns with the Teton peaks behind them. Best afternoon light. Bison often graze near the barns.
+      </li>
+      <li>
+        <span class="time-tag">4:30 PM</span> <strong>Oxbow Bend</strong> (north of Moran Junction). A slow meander of the Snake River creates a perfect Teton reflection. Wildlife area — look for moose, bald eagles, great blue herons, trumpeter swans. Best wildlife spot in Grand Teton besides Moose Ponds.
+      </li>
+      <li class="charge">
+        <span class="time-tag">5:30 PM</span> Check into hotel in Jackson or Moose area. <strong>EV charging in Jackson:</strong> Tesla Supercharger (multiple in Jackson Hole), Electrify America available.
+        <span class="ev-tag">⚡ CHARGE OVERNIGHT AT HOTEL</span>
+        <div class="overnight-tag">🌙 OVERNIGHT · Jackson, WY · Pre-book: Wyoming Inn of Jackson, Hotel 43, or Anvil Hotel. Ask for EV plug or find nearby supercharger.</div>
+      </li>
+      <li>
+        <span class="time-tag">7:00 PM</span> Dinner in Jackson: <strong>Snake River Brewing</strong> (best craft beer + food in town, family-friendly), or walk Jackson Town Square, see the famous elk antler arches. Visit Cowboy Bar for live music.
+      </li>
+    </ul>
+  </div>
+</div>
+
+<!-- ===== DAY 7 ===== -->
+<div class="day-card">
+  <div class="day-header teton">
+    <div class="day-num">7</div>
+    <div class="day-info">
+      <div class="day-date">THURSDAY · AUGUST 6, 2026</div>
+      <h3>Grand Teton Morning → Jackson → Bozeman, MT</h3>
+    </div>
+    <span class="day-badge">⛰ Teton Day 2 + Transit</span>
+  </div>
+  <div class="day-body">
+    <ul class="timeline">
+      <li class="highlight">
+        <span class="time-tag">5:30 AM</span> 🌅 <strong>Schwabacher Landing at sunrise.</strong> Take Schwabacher Landing Road (signed, just north of Moose) 1.5 miles to the Snake River braids. The Teton Range reflected in the still beaver ponds at sunrise is the single most beautiful sight of the trip. Bring tripod if you have one. This is a hidden gem that most visitors miss.
+      </li>
+      <li>
+        <span class="time-tag">7:00 AM</span> Return to hotel for breakfast. Pack car completely for departure.
+      </li>
+      <li>
+        <span class="time-tag">8:30 AM</span> Drive back to Grand Teton for final morning. <strong>Taggart Lake Trail</strong> (4.5-mile loop, 2-2.5 hours, easy-moderate) — one of the best family hikes in Grand Teton. Gorgeous alpine lake with Teton peaks reflected. Wildflowers peak in early August. Beavers common near the lake.
+      </li>
+      <li>
+        <span class="time-tag">11:00 AM</span> <strong>Last look at Jenny Lake from the east shore</strong> (no hiking — just the view from the parking area). Say goodbye to the Tetons.
+      </li>
+      <li class="rest">
+        <span class="time-tag">11:30 AM</span> Lunch at <strong>Dornan's Pizza & Pasta</strong> in Moose (indoor seating with Teton views — excellent bison Bolognese per reviews). Stock up at the Trading Post for snacks for the drive.
+      </li>
+      <li>
+        <span class="time-tag">1:00 PM</span> Depart Jackson heading north. Drive through Teton NP, exit north, through Yellowstone west area (avoid traffic), head to Bozeman via US-191 north.
+      </li>
+      <li class="charge">
+        <span class="time-tag">2:00 PM</span> Quick charge in West Yellowstone if needed (Tesla Supercharger at Grizzly & Wolf Discovery Center parking lot, or Holiday Inn destination charger). Otherwise continue.
+        <span class="ev-tag">⚡ CHARGE IF NEEDED</span>
+      </li>
+      <li>
+        <span class="time-tag">4:00 PM</span> <strong>Arrive Bozeman, MT.</strong> Charge at Rivian Network (Hilton Garden Inn) or Tesla Supercharger to 80-100%.
+      </li>
+      <li>
+        <span class="time-tag">5:30 PM</span> Dinner in Bozeman: <strong>Plonk</strong> (upscale wine bar), <strong>Ted's Montana Grill</strong> (bison, excellent), or <strong>Montana Ale Works</strong> (casual brewpub, great for families).
+        <div class="overnight-tag">🌙 OVERNIGHT · Bozeman, MT · Early to bed — long drive tomorrow.</div>
+      </li>
+    </ul>
+  </div>
+</div>
+
+<!-- ===== DAY 8 ===== -->
+<div class="day-card">
+  <div class="day-header return">
+    <div class="day-num">8</div>
+    <div class="day-info">
+      <div class="day-date">FRIDAY · AUGUST 7, 2026</div>
+      <h3>Bozeman → Missoula → Spokane, WA</h3>
+    </div>
+    <span class="day-badge">🚗 Return Journey Day 1</span>
+  </div>
+  <div class="day-body">
+    <ul class="timeline">
+      <li>
+        <span class="time-tag">7:00 AM</span> Depart Bozeman fully charged (100%). Head west on I-90.
+      </li>
+      <li class="charge">
+        <span class="time-tag">10:00 AM</span> <strong>Missoula charge stop</strong> (Electrify America at Walmart Supercenter). 45-60 min rest. Walk the riverfront, grab coffee at Black Coffee Roasting.
+        <span class="ev-tag">⚡ CHARGE STOP</span>
+      </li>
+      <li>
+        <span class="time-tag">11:00 AM</span> Continue west on I-90 toward Coeur d'Alene, ID and Spokane, WA.
+      </li>
+      <li>
+        <span class="time-tag">2:00 PM</span> <strong>Arrive Spokane, WA.</strong> Check in to hotel. Quick charge if needed.
+      </li>
+      <li>
+        <span class="time-tag">3:00 PM</span> Relax. Visit Riverfront Park downtown, let kids run around after the long drives. Dinner at Clover (upscale) or Waste Not Burgers (casual, excellent).
+        <div class="overnight-tag">🌙 OVERNIGHT · Spokane, WA · Hotel near I-90 for easy morning exit. Charge overnight to 100%.</div>
+      </li>
+    </ul>
+  </div>
+</div>
+
+<!-- ===== DAY 9 ===== -->
+<div class="day-card">
+  <div class="day-header return">
+    <div class="day-num">9</div>
+    <div class="day-info">
+      <div class="day-date">SATURDAY · AUGUST 8, 2026</div>
+      <h3>Spokane → Border → Vancouver BC 🏠</h3>
+    </div>
+    <span class="day-badge">🏠 Final Day — Home</span>
+  </div>
+  <div class="day-body">
+    <ul class="timeline">
+      <li>
+        <span class="time-tag">7:00 AM</span> Depart Spokane on I-90 west, then north on US-2 or SR-20 toward the Sumas/Lynden border crossing. ~290 km (4.5 hrs driving).
+      </li>
+      <li class="charge">
+        <span class="time-tag">9:30 AM</span> Optional charge stop in Wenatchee, WA or similar (Electrify America or Tesla if battery below 40%). Battery should comfortably cover Vancouver if starting full from Spokane.
+      </li>
+      <li>
+        <span class="time-tag">11:00 AM</span> Cross US-Canada border. Declare any US purchases. Expect 30-60 min border wait on summer Saturday.
+      </li>
+      <li class="highlight">
+        <span class="time-tag">12:30–1:00 PM</span> 🎉 <strong>Arrive Home — Vancouver, BC!</strong> Unpack, recharge the car, and start sorting through your 1,000+ wildlife photos!
+      </li>
+    </ul>
+  </div>
+</div>
+
+<!-- ============================================================
+     SECTION 3: TOP 5 HIKES
+     ============================================================ -->
+<div class="section-head">
+  <span class="section-num">03</span>
+  <h2>Top Hikes — Yellowstone &amp; Grand Teton</h2>
+</div>
+
+<p style="margin-bottom:1.2rem; font-size:0.9rem; color:#5A4A3A;">Always carry bear spray on every trail. Hike in groups, make noise, never run. Buy bear spray at REI Bozeman or Gardiner outfitters (~$40-50 USD to rent or buy).</p>
+
+<h3 style="font-family:'Playfair Display',serif; color:var(--pine); margin:1rem 0 0.8rem; font-size:1.2rem;">🌋 YELLOWSTONE — Top 5 Hikes</h3>
+
+<div class="hike-card">
+  <div class="hike-name">1. Mount Washburn via Dunraven Pass</div>
+  <div class="hike-meta">
+    <span class="hike-tag moderate">⬆ Moderate-Hard</span>
+    <span class="hike-tag">6.4 mi roundtrip</span>
+    <span class="hike-tag">+1,400 ft gain</span>
+    <span class="hike-tag">3–4 hrs</span>
+    <span class="hike-tag">Best: Morning Aug 4</span>
+  </div>
+  <p>The crown jewel hike of Yellowstone. Panoramic 360° views of the Tetons, Beartooth Mountains, the Grand Canyon of Yellowstone, and the caldera. Bighorn sheep frequent the summit. Indian paintbrush and lupine wildflowers are stunning in August. The fire lookout tower has restrooms and exhibits.</p>
+</div>
+
+<div class="hike-card">
+  <div class="hike-name">2. North Rim Trail + Brink of Lower Falls</div>
+  <div class="hike-meta">
+    <span class="hike-tag easy">⬆ Easy</span>
+    <span class="hike-tag">3–5 mi (flexible)</span>
+    <span class="hike-tag">+600 ft to brink</span>
+    <span class="hike-tag">2–3 hrs</span>
+    <span class="hike-tag">Best: Aug 2 afternoon</span>
+  </div>
+  <p>Arguably the most dramatic short hike in any national park. The Brink of Lower Falls descends steeply to the very edge of the 308-foot waterfall — twice the height of Niagara. Thundering water, rainbow mist, and jaw-dropping canyon views. The North Rim Trail connects Lookout Point, Grandview, and Inspiration Point.</p>
+</div>
+
+<div class="hike-card">
+  <div class="hike-name">3. Grand Prismatic Spring Overlook Trail</div>
+  <div class="hike-meta">
+    <span class="hike-tag easy">⬆ Easy</span>
+    <span class="hike-tag">0.8 mi roundtrip</span>
+    <span class="hike-tag">+100 ft gain</span>
+    <span class="hike-tag">30 min</span>
+    <span class="hike-tag">Best: Late afternoon Aug 3</span>
+  </div>
+  <p>Short walk up a hillside behind Midway Geyser Basin for the aerial view of Grand Prismatic Spring — the vivid blue, teal, green, yellow and orange rings are caused by heat-loving bacteria. This is the postcard image of Yellowstone. Best viewed in afternoon when steam disperses. Absolutely unmissable.</p>
+</div>
+
+<div class="hike-card">
+  <div class="hike-name">4. Lamar River Trail (Slough Creek area)</div>
+  <div class="hike-meta">
+    <span class="hike-tag easy">⬆ Easy</span>
+    <span class="hike-tag">Up to 7 mi out-and-back</span>
+    <span class="hike-tag">Flat meadow terrain</span>
+    <span class="hike-tag">Go as far as you want</span>
+    <span class="hike-tag">Best: Dawn Aug 2 or 4</span>
+  </div>
+  <p>Walk as far as you wish through America's Serengeti. This nearly flat trail passes through open sagebrush meadows with big views. Prime wolf, bison, grizzly, and pronghorn territory. Many wildlife-watchers hike 1-2 miles out to find their own quiet viewpoint. Feels like stepping into a David Attenborough documentary.</p>
+</div>
+
+<div class="hike-card">
+  <div class="hike-name">5. Storm Point Loop (Yellowstone Lake)</div>
+  <div class="hike-meta">
+    <span class="hike-tag easy">⬆ Easy</span>
+    <span class="hike-tag">2.5 mi loop</span>
+    <span class="hike-tag">Minimal elevation</span>
+    <span class="hike-tag">1–1.5 hrs</span>
+    <span class="hike-tag">Best: Afternoon Aug 3</span>
+  </div>
+  <p>A lovely, approachable loop through lodgepole forest and open meadows to a windy promontory above Yellowstone Lake. Wildlife common along the shoreline. Great family hike after lunch when the morning crowds have thinned. Excellent birdwatching; yellow warblers, osprey, and sandpipers frequent the area.</p>
+</div>
+
+<h3 style="font-family:'Playfair Display',serif; color:#1A2F4A; margin:1.5rem 0 0.8rem; font-size:1.2rem;">⛰ GRAND TETON — Top 5 Hikes</h3>
+
+<div class="hike-card teton">
+  <div class="hike-name">1. Hidden Falls + Inspiration Point (via Boat Shuttle)</div>
+  <div class="hike-meta">
+    <span class="hike-tag easy">⬆ Easy-Moderate</span>
+    <span class="hike-tag">1.8 mi from boat dock</span>
+    <span class="hike-tag">+620 ft to Inspiration Pt</span>
+    <span class="hike-tag">2–3 hrs</span>
+    <span class="hike-tag">Aug 5</span>
+  </div>
+  <p>The quintessential Grand Teton family hike. Take the boat shuttle across Jenny Lake ($20/pp RT, departs every 10-15 min), then easy flat walk to the 100-foot Hidden Falls waterfall. Continue up steep but short switchbacks to Inspiration Point for panoramic Jackson Hole valley views. Kids 4+ manage fine. Arrive before 9 AM or after 3 PM for parking.</p>
+</div>
+
+<div class="hike-card teton">
+  <div class="hike-name">2. Taggart Lake Trail</div>
+  <div class="hike-meta">
+    <span class="hike-tag easy">⬆ Easy-Moderate</span>
+    <span class="hike-tag">4.5 mi loop</span>
+    <span class="hike-tag">+360 ft gain</span>
+    <span class="hike-tag">2–2.5 hrs</span>
+    <span class="hike-tag">Morning Aug 6</span>
+  </div>
+  <p>Consistently rated the best family hike in Grand Teton. The trail winds through lodgepole forests and wildflower meadows to an alpine lake with spectacular Teton reflections. Beaver activity common near the lake. The 2016 Berry Fire shaped the landscape; beautiful burned snag forest with wildflower regrowth. Ample parking.</p>
+</div>
+
+<div class="hike-card teton">
+  <div class="hike-name">3. Moose Ponds Loop</div>
+  <div class="hike-meta">
+    <span class="hike-tag easy">⬆ Easy</span>
+    <span class="hike-tag">3.6 mi loop</span>
+    <span class="hike-tag">Minimal elevation</span>
+    <span class="hike-tag">1.5–2 hrs</span>
+    <span class="hike-tag">Anytime Aug 5-6</span>
+  </div>
+  <p>Start at Jenny Lake and take the counterclockwise trail to Moose Ponds — one of the best trails in all of Grand Teton for seeing actual moose. The ponds sit in a wet meadow perfect for moose browsing. Also excellent for birdwatching and quiet reflection. Pair with the Jenny Lake Loop for a full morning.</p>
+</div>
+
+<div class="hike-card teton">
+  <div class="hike-name">4. Lakeshore Trail (Colter Bay)</div>
+  <div class="hike-meta">
+    <span class="hike-tag easy">⬆ Easy</span>
+    <span class="hike-tag">2.2 mi loop</span>
+    <span class="hike-tag">Flat</span>
+    <span class="hike-tag">1–1.5 hrs</span>
+    <span class="hike-tag">Morning Aug 5</span>
+  </div>
+  <p>A lovely, easy stroll along two island peninsulas on Jackson Lake at Colter Bay. Fantastic Teton views across the lake, sandy beaches, and shaded forest paths. Great for younger children or as a warm-up before bigger hikes. Access right from Colter Bay Village (where you can also have breakfast).</p>
+</div>
+
+<div class="hike-card teton">
+  <div class="hike-name">5. String Lake + Leigh Lake</div>
+  <div class="hike-meta">
+    <span class="hike-tag easy">⬆ Easy</span>
+    <span class="hike-tag">3.7 mi out-back</span>
+    <span class="hike-tag">Minimal elevation</span>
+    <span class="hike-tag">2 hrs</span>
+    <span class="hike-tag">Flexible</span>
+  </div>
+  <p>Walk from String Lake to the serene Leigh Lake along a flat, shaded trail with extraordinary up-close Teton views. The crystal-clear glacial water is breathtaking. Kids can swim at the sandy String Lake beach on hot August days (the water is cold but refreshing). One of the least crowded beautiful trails in the park.</p>
+</div>
+
+<!-- ============================================================
+     SECTION 4: RESTAURANTS
+     ============================================================ -->
+<div class="section-head">
+  <span class="section-num">04</span>
+  <h2>Where to Eat — Inside the Parks &amp; Gateway Towns</h2>
+</div>
+
+<h3 style="font-family:'Playfair Display',serif; color:var(--pine); margin:0.5rem 0 0.8rem;">🍽 Yellowstone</h3>
+
+<div class="two-col">
+  <div>
+    <div class="resto-card">
+      <span class="resto-icon">🏰</span>
+      <div>
+        <div class="resto-name">Old Faithful Inn Dining Room <span class="price-tag">$$$$</span></div>
+        <div class="resto-loc">OLD FAITHFUL AREA</div>
+        <div class="resto-desc">The most iconic dining experience in any national park — 1904 log-cabin architecture, giant stone fireplace, views of Old Faithful. Full breakfast buffet ($22-28) and elegant dinner (prime rib, bison, trout). RESERVE MONTHS IN ADVANCE at yellowstonenationalparklodges.com.</div>
+      </div>
+    </div>
+    <div class="resto-card">
+      <span class="resto-icon">🍖</span>
+      <div>
+        <div class="resto-name">Old Faithful Lodge Cafeteria <span class="price-tag">$$</span></div>
+        <div class="resto-loc">OLD FAITHFUL AREA</div>
+        <div class="resto-desc">Front-row window seats overlooking Old Faithful. Bison meatloaf, carved turkey, salads, deli. Lunch/dinner. No reservation needed. Get a window seat early for the next eruption — best-value dining experience in the park.</div>
+      </div>
+    </div>
+    <div class="resto-card">
+      <span class="resto-icon">🍜</span>
+      <div>
+        <div class="resto-name">Canyon Lodge Eatery (M66 Grill) <span class="price-tag">$$-$$$</span></div>
+        <div class="resto-loc">CANYON VILLAGE — YOUR CAMP HQ</div>
+        <div class="resto-desc">Built 2015, modern design. Best casual dining at Canyon. Wok station (build-your-own stir-fry), burger station, omelets at breakfast. M66 Bar & Grill is the sit-down option. Go at 5 PM or 7:30 PM to avoid peak crowds. Breakfast here is very good.</div>
+      </div>
+    </div>
+  </div>
+  <div>
+    <div class="resto-card">
+      <span class="resto-icon">🍦</span>
+      <div>
+        <div class="resto-name">Canyon Soda Fountain & Grill <span class="price-tag">$-$$</span></div>
+        <div class="resto-loc">CANYON VILLAGE</div>
+        <div class="resto-desc">Classic retro diner burgers, hot dogs, shakes. Montana-made Wilcoxson's ice cream in flavors like Montana Moose Moss and Huckleberry. The kids will request this daily. Delaware North operated — reviews say fresher food than cafeteria next door.</div>
+      </div>
+    </div>
+    <div class="resto-card">
+      <span class="resto-icon">🐴</span>
+      <div>
+        <div class="resto-name">Old West Dinner Cookout (Roosevelt Lodge) <span class="price-tag">$$$</span></div>
+        <div class="resto-loc">TOWER-ROOSEVELT AREA</div>
+        <div class="resto-desc">Horseback or wagon ride to an outdoor cookout — steak, corn on the cob, Roosevelt beans, cornbread. The most unique dining experience in the park. Book 6+ months ahead. Runs June-August. Kids love the wagon ride version. ~$80-100/adult, less for kids.</div>
+      </div>
+    </div>
+    <div class="resto-card">
+      <span class="resto-icon">🌊</span>
+      <div>
+        <div class="resto-name">Lake Yellowstone Hotel Dining Room <span class="price-tag">$$$</span></div>
+        <div class="resto-loc">LAKE VILLAGE</div>
+        <div class="resto-desc">Park's most elegant historic dining, 1891 building. Steelhead trout, maple-glazed pork chops, Montana cheeses. Floor-to-ceiling windows with Yellowstone Lake views. Dinner reservations highly recommended. Reamer Lounge for cocktails beforehand.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<h3 style="font-family:'Playfair Display',serif; color:var(--pine); margin:1.2rem 0 0.8rem;">🍽 Gardiner & Bozeman (Gateway Towns)</h3>
+
+<div class="two-col">
+  <div>
+    <div class="resto-card">
+      <span class="resto-icon">🍕</span>
+      <div>
+        <div class="resto-name">Wild West Pizzeria & Saloon <span class="price-tag">$$</span></div>
+        <div class="resto-loc">WEST YELLOWSTONE, MT</div>
+        <div class="resto-desc">Locals' unanimous choice. Fantastic wood-fired pizza, casual vibe, Montana craft beers. Perfect for unwinding after a long park day. Get the bison topping if available. Often busy — arrive early or expect a wait.</div>
+      </div>
+    </div>
+    <div class="resto-card">
+      <span class="resto-icon">🥩</span>
+      <div>
+        <div class="resto-name">Ted's Montana Grill <span class="price-tag">$$-$$$</span></div>
+        <div class="resto-loc">BOZEMAN, MT</div>
+        <div class="resto-desc">Ted Turner's bison-focused restaurant. All-natural bison burgers, bison chili, bison short ribs. Family-friendly, spacious. One of the best meals you'll have on the trip. Finish with a Huckleberry crème brûlée.</div>
+      </div>
+    </div>
+  </div>
+  <div>
+    <div class="resto-card">
+      <span class="resto-icon">🍻</span>
+      <div>
+        <div class="resto-name">Firehole Bar-B-Que Co. <span class="price-tag">$$</span></div>
+        <div class="resto-loc">WEST YELLOWSTONE, MT</div>
+        <div class="resto-desc">Excellent smoked meats — pulled pork, brisket, ribs. Fast-moving line even when crowded. The loaded potato is a legend. Great for feeding hungry families after a full day in the park. Get the full rack.</div>
+      </div>
+    </div>
+    <div class="resto-card">
+      <span class="resto-icon">🌿</span>
+      <div>
+        <div class="resto-name">Tumbleweed Bookstore & Café <span class="price-tag">$</span></div>
+        <div class="resto-loc">GARDINER, MT</div>
+        <div class="resto-desc">Perfect breakfast stop before entering the park. Great coffee, pastries, and light meals. Attached bookstore with excellent Yellowstone literature. A Gardiner institution. Opens early.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<h3 style="font-family:'Playfair Display',serif; color:#1A2F4A; margin:1.2rem 0 0.8rem;">🍽 Grand Teton &amp; Jackson, WY</h3>
+
+<div class="two-col">
+  <div>
+    <div class="resto-card">
+      <span class="resto-icon">🤠</span>
+      <div>
+        <div class="resto-name">Dornan's Chuckwagon <span class="price-tag">$$</span></div>
+        <div class="resto-loc">MOOSE, WY · Inside GTNP</div>
+        <div class="resto-desc">A Grand Teton institution since 1948. Outdoor seating with the absolute best Teton view of any restaurant in the park. Sourdough pancakes for breakfast, bison burgers and BBQ pulled pork for lunch/dinner. Perfect family stop. On summer Mondays, free live Hootenanny music.</div>
+      </div>
+    </div>
+    <div class="resto-card">
+      <span class="resto-icon">🍺</span>
+      <div>
+        <div class="resto-name">Snake River Brewing <span class="price-tag">$$</span></div>
+        <div class="resto-loc">JACKSON, WY</div>
+        <div class="resto-desc">Jackson's best craft brewery. Award-winning beers — try the Pako's IPA or Zonker Stout. Excellent pub food: elk nachos, local trout, burgers. Family section available. The go-to evening restaurant in Jackson for families.</div>
+      </div>
+    </div>
+  </div>
+  <div>
+    <div class="resto-card">
+      <span class="resto-icon">🌙</span>
+      <div>
+        <div class="resto-name">Bar J Chuckwagon Dinner Show <span class="price-tag">$$$</span></div>
+        <div class="resto-loc">WILSON, WY · Near Jackson</div>
+        <div class="resto-desc">Classic Wyoming evening experience — cowboy music, cornball comedy, hearty ranch dinner (beef, beans, cornbread, biscuits). A working ranch operation for 40+ years. Buy tickets in advance. Go for the 7:30 PM show. The musical performance is genuinely excellent — Grammy-level cowboys.</div>
+      </div>
+    </div>
+    <div class="resto-card">
+      <span class="resto-icon">🍕</span>
+      <div>
+        <div class="resto-name">Dornan's Pizza & Pasta <span class="price-tag">$$</span></div>
+        <div class="resto-loc">MOOSE, WY · Inside GTNP</div>
+        <div class="resto-desc">Cozy indoor restaurant with Teton views. Bison Bolognese, excellent ravioli, fresh salads. Open year-round. Great for a post-hike dinner with good wine (the attached wine shop has 1,500+ bottles). More intimate than the Chuckwagon.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================
+     SECTION 5: EV CHARGING STATIONS
+     ============================================================ -->
+<div class="section-head">
+  <span class="section-num">05</span>
+  <h2>EV Charging Stations — Complete Route Map</h2>
+</div>
+
+<table class="charge-table">
+  <tr>
+    <th>Location</th>
+    <th>Network</th>
+    <th>Speed</th>
+    <th>Notes for Ioniq 9</th>
+  </tr>
+  <tr>
+    <td><strong>Vancouver, BC — Home</strong><br><small>Start fully charged</small></td>
+    <td class="charge-network">Home / BC Hydro</td>
+    <td class="charge-speed">100%</td>
+    <td>Depart with 100% SOC. Range: ~440 km to Moses Lake.</td>
+  </tr>
+  <tr>
+    <td><strong>Moses Lake, WA</strong><br><small>Walmart Supercenter, 2401 Yonezawa Blvd</small></td>
+    <td class="charge-network">Electrify America</td>
+    <td class="charge-speed">150 kW CCS</td>
+    <td>~290 km from Vancouver. Battery ~40-50%. Charge 30-35 min to 80%. Dinner here Day 1.</td>
+  </tr>
+  <tr>
+    <td><strong>Spokane, WA</strong><br><small>TA Petro, 10506 W Aero Rd / Multiple locations</small></td>
+    <td class="charge-network">Tesla / Electrify America</td>
+    <td class="charge-speed">250–350 kW</td>
+    <td>Overnight stop. Charge to 100% overnight if hotel has Level 2. EA at Walmart is 350kW. 101 DC fast chargers in Spokane.</td>
+  </tr>
+  <tr>
+    <td><strong>Missoula, MT</strong><br><small>Walmart Supercenter, 3555 Mullan Rd</small></td>
+    <td class="charge-network">Electrify America</td>
+    <td class="charge-speed">50–150 kW CCS</td>
+    <td>~320 km from Spokane. 11 DC fast chargers in Missoula. Lunch break here. Charge 45-60 min to 80%.</td>
+  </tr>
+  <tr>
+    <td><strong>Bozeman, MT</strong><br><small>Hilton Garden Inn, 2023 Commerce Way</small></td>
+    <td class="charge-network">Rivian Adventure Network</td>
+    <td class="charge-speed">300 kW CCS ✓</td>
+    <td>BEST CHARGER on route. 800V compatible with Ioniq 9 = full speed. 8 Rivian stations in Bozeman. Charge to 100% before Gardiner. 20 DC fast chargers in Bozeman total.</td>
+  </tr>
+  <tr>
+    <td><strong>Gardiner, MT ⭐</strong><br><small>Just outside North Entrance</small></td>
+    <td class="charge-network">Rivian Adventure Network</td>
+    <td class="charge-speed">300 kW CCS ✓</td>
+    <td>4 × 300kW ports, open to all EVs. Perfect 800V match for Ioniq 9. Charge 10→80% in ~24 min. CHARGE TO 100% here — park has only Level 2 inside. Also ChargePoint L2+DC at nearby location.</td>
+  </tr>
+  <tr>
+    <td><strong>Canyon Village — FREE ⭐</strong><br><small>In front of Rhyolite Lodge &amp; Washburn Lodge</small></td>
+    <td class="charge-network">Yellowstone NPS (Free)</td>
+    <td class="charge-speed">Level 2 (J1772)</td>
+    <td>Free, public, first-come first-served. Plug in during meals, hikes, sleep. Use NACS adapter. Adds ~20-40 km/hr. Enough for daily park driving (40-60 km/day). NOT a fast charger — plan around Gardiner for fast charging.</td>
+  </tr>
+  <tr>
+    <td><strong>Mammoth Hot Springs — FREE</strong><br><small>Haynes Admin Building + Hotel NW corner</small></td>
+    <td class="charge-network">Yellowstone NPS (Free)</td>
+    <td class="charge-speed">Level 2 (J1772)</td>
+    <td>3 stations. Good to plug in while walking the terraces (1.5-2 hrs). First-come first-served.</td>
+  </tr>
+  <tr>
+    <td><strong>Old Faithful — FREE</strong><br><small>Old Faithful Lodge Cabins, outside Showerhouse 1</small></td>
+    <td class="charge-network">Yellowstone NPS (Free)</td>
+    <td class="charge-speed">Level 2 (J1772)</td>
+    <td>Plug in during lunch/geyser viewing. 2-3 hr stop adds useful range. Most sought-after in summer — arrive early.</td>
+  </tr>
+  <tr>
+    <td><strong>West Yellowstone, MT</strong><br><small>Grizzly &amp; Wolf Discovery Center parking</small></td>
+    <td class="charge-network">Tesla Supercharger</td>
+    <td class="charge-speed">NACS ~150 kW</td>
+    <td>Ioniq 9 can use NACS natively. Note: older V2/V3 chargers cap Ioniq 9 at ~100kW due to 400V limitation. Use only if needed. Holiday Inn also has L2 destination chargers.</td>
+  </tr>
+  <tr>
+    <td><strong>Jackson, WY</strong><br><small>Multiple locations downtown</small></td>
+    <td class="charge-network">Tesla / EA / ChargePoint</td>
+    <td class="charge-speed">150–250 kW</td>
+    <td>Good charging infrastructure. Use overnight at hotel to top up for Bozeman drive. EA and Tesla Supercharger both in town.</td>
+  </tr>
+  <tr>
+    <td><strong>Return: Bozeman + Missoula + Spokane</strong></td>
+    <td class="charge-network">Rivian / EA / Tesla</td>
+    <td class="charge-speed">150–300 kW</td>
+    <td>Same stations as outbound. Rivian in Bozeman for full-speed charge. EA in Missoula. Spokane overnight for 100%.</td>
+  </tr>
+</table>
+
+<div class="tip-box">
+  <strong>📱 Essential Apps:</strong> Download <strong>PlugShare</strong> (community EV map) and <strong>A Better Routeplanner (ABRP)</strong> before leaving. Set vehicle to Ioniq 9 2026. These show real-time availability and elevation-adjusted range. Also download the <strong>Electrify America</strong> and <strong>Rivian</strong> apps and create accounts BEFORE the trip — payment setup at a charger wastes precious time.
+</div>
+
+<!-- ============================================================
+     SECTION 6: HIDDEN GEMS
+     ============================================================ -->
+<div class="section-head">
+  <span class="section-num">06</span>
+  <h2>Hidden Gems — Off the Beaten Path</h2>
+</div>
+
+<div class="three-col">
+  <div class="gem-card">
+    <h4>🌊 Boiling River</h4>
+    <p>Where hot spring water meets the icy Gardner River — you can literally SWIM at the junction! Warm, mineral-rich water in a wild setting. Only legal swim spot at the north end of the park. Arrive before 8 AM or after 5 PM. Located 2 miles north of Mammoth Hot Springs.</p>
+    <span class="gem-loc">📍 GPS: 44.9882°N, 110.7108°W · North of Mammoth · Free</span>
+  </div>
+
+  <div class="gem-card">
+    <h4>🔥 Firehole Swimming Area</h4>
+    <p>One of only two legal swimming holes in Yellowstone, heated by geothermal runoff in the Firehole River. Gorgeous canyon walls. Dramatic. Find it on Firehole Canyon Drive (3-mile one-way road south of Madison Junction). The kids will absolutely love this secret.</p>
+    <span class="gem-loc">📍 Firehole Canyon Drive · South of Madison Junction · Free</span>
+  </div>
+
+  <div class="gem-card">
+    <h4>🐟 Trout Lake</h4>
+    <p>Short but steep 0.5-mile trail leads to a hidden gem: a mountain lake where you can watch huge cutthroat trout spawning in crystal-clear water in summer. Almost no one knows this exists. Incredible moment. Located near Pebble Creek Campground in the northeast corner.</p>
+    <span class="gem-loc">📍 Northeast Entrance Rd, west of Pebble Creek · 1 mi roundtrip</span>
+  </div>
+
+  <div class="gem-card">
+    <h4>💧 Lone Star Geyser</h4>
+    <p>A 5-mile roundtrip hike (or bike) from the Old Faithful area along the Firehole River through unburned lodgepole forest. Erupts every 3 hours but you'll nearly be alone when it goes off. The geyser cone is massive and beautiful. The walk itself is peaceful and wildlife-rich.</p>
+    <span class="gem-loc">📍 3.5 miles SE of Old Faithful · Kepler Cascades Trailhead</span>
+  </div>
+
+  <div class="gem-card">
+    <h4>🌋 Firehole Lake Drive</h4>
+    <p>A quiet 3-mile one-way road south of Madison Junction. See the Great Fountain Geyser (erupts 1-2x/day, spectacular when it goes), White Dome Geyser, and Fountain Lake. Far fewer crowds than Grand Prismatic. Locals' alternative to the busy main loop road.</p>
+    <span class="gem-loc">📍 South of Madison Junction on Grand Loop Rd · 3-mile scenic drive</span>
+  </div>
+
+  <div class="gem-card">
+    <h4>🦅 Artist Point — Sunset</h4>
+    <p>Everyone visits Artist Point at midday. Come at 7-8 PM in August for golden hour magic — the canyon walls turn deep amber and orange, the falls glow, and the crowds are gone. One of the most photographed spots in Yellowstone transforms into something ethereal.</p>
+    <span class="gem-loc">📍 South Rim Drive · Canyon Village Area · Free · Sunset = 8:30 PM in August</span>
+  </div>
+
+  <div class="gem-card">
+    <h4>🌅 Schwabacher Landing — Dawn</h4>
+    <p>The most beautiful hidden spot in Grand Teton. Take the 1.5-mile dirt road at 5:30 AM. Beaver ponds perfectly reflect the Cathedral Group peaks in the still water. Ansel Adams would approve. Almost nobody is here before 7 AM. Possibly the most beautiful 30 minutes of the entire trip.</p>
+    <span class="gem-loc">📍 Schwabacher Landing Rd, 5 miles north of Moose, GTNP</span>
+  </div>
+
+  <div class="gem-card">
+    <h4>🐦 Oxbow Bend at Dusk</h4>
+    <p>This oxbow lake on the Snake River is the best wildlife-viewing pullout in Grand Teton — moose, bald eagles, great blue herons, beaver, and trumpeter swans. But visit at sunset (8-9 PM in August) when the light turns gold and the wildlife is most active. Absolutely stunning photography.</p>
+    <span class="gem-loc">📍 US-89/191, 1 mile east of North Jenny Lake Jct · GTNP</span>
+  </div>
+
+  <div class="gem-card">
+    <h4>🐄 Mormon Row at Golden Hour</h4>
+    <p>The iconic weathered Moulton Barns on Antelope Flats Road are spectacular at dawn or dusk when the Teton Range glows behind them. Bison often graze right in front of the barns for perfect composition. Visit at 6 AM or 8 PM for the best light. A 5-minute detour from the main road.</p>
+    <span class="gem-loc">📍 Antelope Flats Rd, 2 miles east of Moose-Jackson Hwy · GTNP · Free</span>
+  </div>
+</div>
+
+<!-- ============================================================
+     SECTION 7: EXPENSE ESTIMATE
+     ============================================================ -->
+<div class="section-head">
+  <span class="section-num">07</span>
+  <h2>Estimated Trip Expenses — Family of 4</h2>
+</div>
+
+<div class="tip-box" style="margin-bottom:1.2rem;">
+  <strong>⚠️ 2026 International Visitor Fee:</strong> As Canadians, you are non-US residents. Best value: buy the <strong>Non-Resident America the Beautiful Annual Pass ($250 USD)</strong> which covers entrance fees at all National Parks for a year. Individual park entry: $35/vehicle standard + $100/person age 16+ surcharge per park (so 2 adults = $200 surcharge per park, or $400 total for both parks, plus $70 entrance = $470 without pass). The $250 annual pass is the clear winner if any adults are 16+.
+</div>
+
+<table class="expense-table">
+  <tr>
+    <th>Category</th>
+    <th>Detail</th>
+    <th>Cost (USD)</th>
+  </tr>
+  <tr>
+    <td class="category"><strong>Park Fees</strong></td>
+    <td class="note">Non-Resident America the Beautiful Annual Pass (covers Yellowstone + GTNP + all US national parks for 1 yr)</td>
+    <td class="amount">$250</td>
+  </tr>
+  <tr>
+    <td class="category"><strong>Camping</strong></td>
+    <td class="note">Canyon Campground × 3 nights @ $35/night · Book recreation.gov well in advance</td>
+    <td class="amount">$105</td>
+  </tr>
+  <tr>
+    <td class="category"><strong>Hotels (5 nights)</strong></td>
+    <td class="note">Spokane (×2) + Bozeman (×2) + Jackson (×1) · Budget $150-180/night summer peak</td>
+    <td class="amount">$750–900</td>
+  </tr>
+  <tr>
+    <td class="category"><strong>Food / Dining</strong></td>
+    <td class="note">~$80–120/day × 9 days (mix of camp cooking, cafeteria, and restaurants). Budget more for Jackson/Bozeman restaurants.</td>
+    <td class="amount">$720–1,080</td>
+  </tr>
+  <tr>
+    <td class="category"><strong>EV Charging</strong></td>
+    <td class="note">Electrify America ~$0.34/kWh · Rivian ~$0.30/kWh · ~8 fast-charge sessions × ~60 kWh avg = ~$145-175. Plus free Level 2 in park.</td>
+    <td class="amount">$145–175</td>
+  </tr>
+  <tr>
+    <td class="category"><strong>Jenny Lake Boat Shuttle</strong></td>
+    <td class="note">$20/person roundtrip × 4 people</td>
+    <td class="amount">$80</td>
+  </tr>
+  <tr>
+    <td class="category"><strong>Bear Spray</strong></td>
+    <td class="note">2 × large cans at REI Bozeman or Gardiner (~$45-50 each). Essential — do not skip this.</td>
+    <td class="amount">$90–100</td>
+  </tr>
+  <tr>
+    <td class="category"><strong>Bar J Chuckwagon Dinner</strong></td>
+    <td class="note">Optional but recommended · ~$55/adult, $30/child · Family of 4</td>
+    <td class="amount">$150–200</td>
+  </tr>
+  <tr>
+    <td class="category"><strong>Souvenirs &amp; Gifts</strong></td>
+    <td class="note">Canyon General Store, Jackson shops, etc.</td>
+    <td class="amount">$150–300</td>
+  </tr>
+  <tr>
+    <td class="category"><strong>Miscellaneous</strong></td>
+    <td class="note">Firewood at campground, ice, laundry, tips, unexpected stops</td>
+    <td class="amount">$100–200</td>
+  </tr>
+  <tr>
+    <td><strong>TOTAL (USD)</strong></td>
+    <td class="note">Mid-range estimate</td>
+    <td class="amount"><strong>$2,540–3,390 USD</strong></td>
+  </tr>
+  <tr>
+    <td><strong>Approx. in CAD</strong></td>
+    <td class="note">At ~1.38 CAD/USD exchange rate (verify current rate)</td>
+    <td class="amount"><strong>~$3,500–4,680 CAD</strong></td>
+  </tr>
+</table>
+
+<div class="tip-box">
+  <strong>💰 Money-Saving Tips:</strong> (1) Cook at campsite 2-3 nights (camp stove meals save $50-80). (2) Pack a large cooler with snacks, drinks, and lunch items from Bozeman Walmart — saves $30-50/day inside the park where food is expensive. (3) Huckleberry jam from Gardiner shops makes excellent affordable souvenirs. (4) The free Level 2 chargers in the park save ~$40-60 in charging costs.
+</div>
+
+<!-- ============================================================
+     SECTION 8: PACKING LIST
+     ============================================================ -->
+<div class="section-head">
+  <span class="section-num">08</span>
+  <h2>What to Buy / Pack Before You Go</h2>
+</div>
+
+<div class="pack-section">
+  <h3>⚠️ Non-Negotiable Safety Items</h3>
+  <div class="pack-grid">
+    <div class="pack-item critical">Bear Spray × 2 cans (one per adult hiker)</div>
+    <div class="pack-item critical">Binoculars (10×42 recommended for wildlife)</div>
+    <div class="pack-item critical">NACS-to-CCS1 EV adapter (keep in frunk)</div>
+    <div class="pack-item critical">Offline maps: Download NPS app Yellowstone & Grand Teton maps. No cell service in park!</div>
+    <div class="pack-item critical">First Aid Kit (blister care, antiseptic, bandages)</div>
+    <div class="pack-item critical">Water filtration (LifeStraw or Sawyer) + 2L water bottles per person</div>
+  </div>
+
+  <h3>🏕 Camping Gear (Canyon Campground)</h3>
+  <div class="pack-grid">
+    <div class="pack-item">4-season tent (4-person) — it CAN rain in August</div>
+    <div class="pack-item">Sleeping bags (rated to 40°F / 4°C — nights get cold)</div>
+    <div class="pack-item">Sleeping pads / air mattresses</div>
+    <div class="pack-item">Headlamps × 4 (bear country — no flashlights)</div>
+    <div class="pack-item">Camp stove + fuel + cookware set</div>
+    <div class="pack-item">Food bear canister or use campground bear box (required)</div>
+    <div class="pack-item">Camp chairs × 4 + folding table</div>
+    <div class="pack-item">Cooler (large, 60L+) with ice for 3 days</div>
+    <div class="pack-item">Firewood — buy at campground store (no collecting in park)</div>
+    <div class="pack-item">Camp kitchen — dish soap, sponge, camp plates, utensils</div>
+  </div>
+
+  <h3>👟 Clothing &amp; Hiking</h3>
+  <div class="pack-grid">
+    <div class="pack-item">Hiking boots (waterproof, broken-in)</div>
+    <div class="pack-item">Rain jacket/poncho × 4 (summer storms common)</div>
+    <div class="pack-item">Fleece or puffy jacket (mornings: 45-55°F)</div>
+    <div class="pack-item">Sun hat / baseball caps</div>
+    <div class="pack-item">Buff/neck gaiter (dust, sun, cold mornings)</div>
+    <div class="pack-item">Lightweight gaiters (muddy trails)</div>
+    <div class="pack-item">Merino wool socks × 6 pairs per person</div>
+    <div class="pack-item">UV-protective sun shirts (long sleeve)</div>
+    <div class="pack-item">Swimsuit (Boiling River + Firehole Swimming Area!)</div>
+    <div class="pack-item">Camp sandals/Crocs for evenings</div>
+  </div>
+
+  <h3>📸 Photography &amp; Technology</h3>
+  <div class="pack-grid">
+    <div class="pack-item">Camera or phone with telephoto lens (wildlife is distant)</div>
+    <div class="pack-item">Portable power bank (10,000+ mAh) — no outlets at campsite</div>
+    <div class="pack-item">Car mount for phone navigation</div>
+    <div class="pack-item">PlugShare, ABRP, NPS app downloaded offline</div>
+    <div class="pack-item">Tripod (for Schwabacher Landing dawn shots!)</div>
+    <div class="pack-item">Dry bags for phone/camera (river spray)</div>
+  </div>
+
+  <h3>🍎 Food &amp; Camp Kitchen</h3>
+  <div class="pack-grid">
+    <div class="pack-item">Trail mix, nuts, granola bars × 30+ servings</div>
+    <div class="pack-item">Instant oatmeal, coffee packets for camp mornings</div>
+    <div class="pack-item">Sandwich supplies for 3 camp lunches</div>
+    <div class="pack-item">Camp dinner ingredients: pasta, dehydrated meals</div>
+    <div class="pack-item">Huckleberry jam (buy in Gardiner, take home!)</div>
+    <div class="pack-item">Reusable water bottles × 4 (at least 1L each)</div>
+    <div class="pack-item">Electrolyte packets (Liquid IV or similar) for hot hike days</div>
+    <div class="pack-item">Insulated coffee mug (early morning wildlife watches)</div>
+  </div>
+
+  <h3>🌿 Health &amp; Comfort</h3>
+  <div class="pack-grid">
+    <div class="pack-item">Sunscreen SPF 50+ (reapply above 8,000 ft!)</div>
+    <div class="pack-item">Insect repellent DEET 30%+ (mosquitoes near meadows)</div>
+    <div class="pack-item">Altitude headache meds (you'll be at 7,000–9,000 ft)</div>
+    <div class="pack-item">Moleskin + blister prevention (long hiking days)</div>
+    <div class="pack-item">Hand sanitizer + biodegradable camp soap</div>
+    <div class="pack-item">Toilet paper + trowel (for backcountry; park has facilities)</div>
+    <div class="pack-item">Prescription meds + extra supply</div>
+    <div class="pack-item">Children's pain reliever if traveling with kids</div>
+  </div>
+</div>
+
+<!-- ============================================================
+     SECTION 9: FINAL QUICK TIPS
+     ============================================================ -->
+<div class="section-head">
+  <span class="section-num">09</span>
+  <h2>Critical Insider Tips</h2>
+</div>
+
+<div class="two-col">
+  <div class="info-card">
+    <h4>🦌 Wildlife Safety</h4>
+    <ul>
+      <li><span class="dot"></span>Stay 25 yards (23m) from bison and elk, 100 yards (91m) from bears and wolves. Closer = $500 fine.</li>
+      <li><span class="dot"></span>Do not get between a mother and calf. Bison are the #1 cause of visitor injuries in Yellowstone.</li>
+      <li><span class="dot"></span>Always carry and know how to use bear spray. Take 10 seconds to watch a YouTube tutorial on deployment before you go.</li>
+      <li><span class="dot"></span>Never run from a bear. Back away slowly. For grizzly: play dead. For black bear: fight back.</li>
+    </ul>
+  </div>
+  <div class="info-card">
+    <h4>🌡 Altitude & Weather</h4>
+    <ul>
+      <li><span class="dot"></span>Canyon Village is at 7,900 ft (2,400m). Expect mild altitude symptoms on arrival Day 2 — headache, fatigue. Drink 2x your normal water.</li>
+      <li><span class="dot"></span>August afternoon thunderstorms are very common and form fast. Be off summits by 1 PM. Carry rain gear every day.</li>
+      <li><span class="dot"></span>Morning temperatures are 45-55°F (7-13°C). Midday can reach 85°F (29°C). Layer aggressively.</li>
+    </ul>
+  </div>
+  <div class="info-card">
+    <h4>⏰ Timing Strategy</h4>
+    <ul>
+      <li><span class="dot"></span>Wildlife (bears, wolves, bison) is most active at dawn (5:30-8:30 AM) and dusk (6:30-9 PM). Build your days around this.</li>
+      <li><span class="dot"></span>Major parking lots (Old Faithful, Grand Prismatic, Jenny Lake) fill by 9-10 AM. Arrive before 8:30 AM or wait until 3 PM.</li>
+      <li><span class="dot"></span>Check Old Faithful eruption predictions at the Visitor Center — they're accurate to within 10 minutes.</li>
+    </ul>
+  </div>
+  <div class="info-card">
+    <h4>📱 Connectivity</h4>
+    <ul>
+      <li><span class="dot"></span>There is almost NO cell service inside Yellowstone. Download offline maps (Google Maps, NPS app, AllTrails) BEFORE entering the park.</li>
+      <li><span class="dot"></span>Download park maps from nps.gov in advance. The Ioniq 9's built-in navigation works offline.</li>
+      <li><span class="dot"></span>The Ioniq 9 has a built-in Wi-Fi hotspot — use it to check road conditions at the few spots with signal (Mammoth, Canyon Village). Spotty but helpful.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="tip-box" style="background:#EEF2FF; border-color:#6366F1;">
+  <strong>📝 Pre-Trip Checklist (Do These NOW):</strong><br>
+  ✓ Book Canyon Campground on <strong>recreation.gov</strong> — books out months in advance for July/August<br>
+  ✓ Reserve Old Faithful Inn Dining Room for dinner (openable 365 days in advance)<br>
+  ✓ Purchase Non-Resident America the Beautiful Pass at <strong>yourpassnow.com</strong> ($250 USD, bring photo ID to show non-US residence)<br>
+  ✓ Book hotels in Spokane (Jul 31, Aug 7), Bozeman (Aug 1, Aug 6), Jackson (Aug 5)<br>
+  ✓ Create Electrify America account + Rivian account for faster charging<br>
+  ✓ Download PlugShare, ABRP, NPS app, AllTrails offline<br>
+  ✓ Reserve Bar J Chuckwagon dinner in Jackson if desired<br>
+  ✓ Buy/rent bear spray (or purchase at REI Bozeman upon arrival)
+</div>
+
+</div><!-- end .container -->
+
+<div class="footer">
+  <strong>Yellowstone & Grand Teton Family Road Trip 2026</strong><br>
+  Vancouver BC · July 31 – August 8 · Hyundai Ioniq 9 Calligraphy AWD<br><br>
+  <em>Distances, fees, and charging data accurate as of May 2026. Verify park fees at nps.gov and charging availability on PlugShare before departure. Always confirm campsite reservations on recreation.gov. Wildlife viewing is unpredictable — the most magical moments are always unplanned.</em>
+</div>
+
+</body>
+</html>
